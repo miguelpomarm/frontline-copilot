@@ -1,0 +1,180 @@
+{
+  "brand": "Aurora Coffee",
+  "region": "New York City",
+  "stores": {
+    "aur_times_square": "Aurora Coffee - Times Square",
+    "aur_brooklyn": "Aurora Coffee - Brooklyn Heights",
+    "aur_soho": "Aurora Coffee - SoHo",
+    "aur_ues": "Aurora Coffee - Upper East Side"
+  },
+  "reviews": [
+    {
+      "id": "rev_001",
+      "store_id": "aur_times_square",
+      "author": "Jennifer M.",
+      "date": "2026-08-14",
+      "rating": 1,
+      "text": "I bit into my almond croissant and found a SHARD OF GLASS. Nearly cracked a tooth. I showed it to the barista and he barely reacted, just offered me a free drink. I've called corporate twice, no response. This is a serious safety issue - someone is going to get hurt."
+    },
+    {
+      "id": "rev_002",
+      "store_id": "aur_times_square",
+      "author": "David K.",
+      "date": "2026-08-12",
+      "rating": 1,
+      "text": "Watched the manager here yell at an elderly woman for asking to have her order remade because it was wrong. She was in tears. Absolutely no excuse for this behavior. Won't come back."
+    },
+    {
+      "id": "rev_003",
+      "store_id": "aur_brooklyn",
+      "author": "sarah_h",
+      "date": "2026-08-10",
+      "rating": 2,
+      "text": "The oat milk in my latte was clearly off - had a weird sour taste I didn't notice until halfway through. Spent the next day sick to my stomach. Please check your refrigeration."
+    },
+    {
+      "id": "rev_004",
+      "store_id": "aur_soho",
+      "author": "Marcus T.",
+      "date": "2026-08-11",
+      "rating": 1,
+      "text": "The bathroom in this location is genuinely disgusting. Overflowing trash, no soap, floor was sticky. If the bathroom looks like this, I can't imagine what the kitchen looks like."
+    },
+    {
+      "id": "rev_005",
+      "store_id": "aur_ues",
+      "author": "Priya S.",
+      "date": "2026-08-09",
+      "rating": 2,
+      "text": "The mobile app orders take longer than ordering at the counter, which defeats the whole point. Waited 15 minutes past my pickup time three visits in a row. Either fix the app or remove it."
+    },
+    {
+      "id": "rev_006",
+      "store_id": "aur_times_square",
+      "author": "Alex R.",
+      "date": "2026-08-08",
+      "rating": 2,
+      "text": "Espresso grinder has been broken for weeks based on the sign taped to the counter. Every latte takes 20+ minutes. When are you going to fix this?"
+    },
+    {
+      "id": "rev_007",
+      "store_id": "aur_brooklyn",
+      "author": "Tom L.",
+      "date": "2026-08-13",
+      "rating": 3,
+      "text": "Latte art was a sad blob. For $6.50 I expect a little more effort."
+    },
+    {
+      "id": "rev_008",
+      "store_id": "aur_soho",
+      "author": "Rachel P.",
+      "date": "2026-08-06",
+      "rating": 3,
+      "text": "Out of oat milk AGAIN. This is like the fourth time in a month. Fine, I'll use whole milk, but it's frustrating."
+    },
+    {
+      "id": "rev_009",
+      "store_id": "aur_ues",
+      "author": "Ben C.",
+      "date": "2026-08-15",
+      "rating": 4,
+      "text": "Nice coffee, but the table I was working at wobbled every time I typed. Maybe put a coaster under the leg?"
+    },
+    {
+      "id": "rev_010",
+      "store_id": "aur_times_square",
+      "author": "Linda W.",
+      "date": "2026-08-07",
+      "rating": 3,
+      "text": "Music was cranked way too loud today. Couldn't hear my own thoughts, let alone have a conversation."
+    },
+    {
+      "id": "rev_011",
+      "store_id": "aur_soho",
+      "author": "Kevin B.",
+      "date": "2026-08-05",
+      "rating": 3,
+      "text": "Prices went up again? A cortado is $5.75 now. Getting close to my limit."
+    },
+    {
+      "id": "rev_012",
+      "store_id": "aur_brooklyn",
+      "author": "Emma D.",
+      "date": "2026-08-14",
+      "rating": 4,
+      "text": "Napkin dispenser was empty and no one restocked it after I asked. Small thing but come on."
+    },
+    {
+      "id": "rev_013",
+      "store_id": "aur_ues",
+      "author": "James F.",
+      "date": "2026-08-10",
+      "rating": 3,
+      "text": "My cortado came out lukewarm. Sent it back, they made a new one which was fine, but shouldn't need to do that."
+    },
+    {
+      "id": "rev_014",
+      "store_id": "aur_brooklyn",
+      "author": "Sophia N.",
+      "date": "2026-08-16",
+      "rating": 5,
+      "text": "The best cortado I've had in NYC, hands down. Beautiful little spot, great vibe. Will be back tomorrow."
+    },
+    {
+      "id": "rev_015",
+      "store_id": "aur_soho",
+      "author": "Michael J.",
+      "date": "2026-08-15",
+      "rating": 5,
+      "text": "My go-to remote work spot. Reliable wifi, great coffee, and the baristas are friendly. Can't ask for more."
+    },
+    {
+      "id": "rev_016",
+      "store_id": "aur_ues",
+      "author": "Isabella G.",
+      "date": "2026-08-13",
+      "rating": 5,
+      "text": "Cozy neighborhood spot with the friendliest staff. Marco always remembers my order. Feels like Cheers but with better coffee."
+    },
+    {
+      "id": "rev_017",
+      "store_id": "aur_brooklyn",
+      "author": "Carlos M.",
+      "date": "2026-08-12",
+      "rating": 5,
+      "text": "Perfect study spot. Quiet upstairs area, great pastries (try the pistachio croissant), and they don't rush you out."
+    },
+    {
+      "id": "rev_018",
+      "store_id": "aur_soho",
+      "author": "Ashley T.",
+      "date": "2026-08-11",
+      "rating": 5,
+      "text": "Consistent quality every single time I come in. That's rare in NYC coffee. Highly recommend."
+    },
+    {
+      "id": "rev_019",
+      "store_id": "aur_times_square",
+      "author": "Nathan H.",
+      "date": "2026-08-16",
+      "rating": 5,
+      "text": "Surprisingly great espresso for a Times Square location. Beat my expectations."
+    },
+    {
+      "id": "rev_020",
+      "store_id": "aur_ues",
+      "author": "Grace K.",
+      "date": "2026-08-14",
+      "rating": 5,
+      "text": "Love this place. Beautiful morning ritual before work. The oat cortado is perfect."
+    },
+    {
+      "id": "rev_021",
+      "store_id": "aur_brooklyn",
+      "author": "Oliver S.",
+      "date": "2026-08-09",
+      "rating": 5,
+      "text": "Been coming here for a year. Genuinely can't fault a single thing. Well done to the whole team."
+    }
+  ]
+}
